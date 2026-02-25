@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Brick
   - Coin Block
+  - Water
+  - Goal
   layers:
   - Default
   - TransparentFX

@@ -39,6 +39,8 @@ public class LevelParser : MonoBehaviour
     public GameObject brickPrefab;
     public GameObject questionBoxPrefab;
     public GameObject stonePrefab;
+    public GameObject waterPrefab;
+    public GameObject goalPrefab; 
 
     void Start()
     {
@@ -76,32 +78,47 @@ public class LevelParser : MonoBehaviour
     
                 if (currentChar == 'x')
                 {
-                    Vector3 position = new Vector3(columnIndex + 0.5f, row + 0.5f, -.5f);
+                    Vector3 position = new Vector3(columnIndex + 0.5f, row + 0.5f, -2f);
                     Transform rockInstance = Instantiate(rockPrefab).transform;
                     rockInstance.position = position;
                 }
                 
                 if (currentChar == 'b')
                 {
-                    Vector3 position = new Vector3(columnIndex + 0.5f, row + 0.5f, -.5f);
+                    Vector3 position = new Vector3(columnIndex + 0.5f, row + 0.5f, -2f);
                     Transform brickInstance = Instantiate(brickPrefab).transform;
                     brickInstance.position = position;
                 }
                 
                 if (currentChar == 's')
                 {
-                    Vector3 position = new Vector3(columnIndex + 0.5f, row + 0.5f, -.5f);
+                    Vector3 position = new Vector3(columnIndex + 0.5f, row + 0.5f, -2f);
                     Transform stoneInstance = Instantiate(stonePrefab).transform;
                     stoneInstance.position = position;
                 }
                 
                 if (currentChar == '?')
                 {
-                    Vector3 position = new Vector3(columnIndex + 0.5f, row + 0.5f, -.5f);
+                    Vector3 position = new Vector3(columnIndex + 0.5f, row + 0.5f, -2f);
                     Transform stoneInstance = Instantiate(questionBoxPrefab).transform;
                     stoneInstance.position = position;
                 }
-
+                
+                // For additional parsable objects. 
+                if (currentChar == 'w')
+                {
+                    Vector3 position = new Vector3(columnIndex + 0.5f, row + 0.5f, -2f);
+                    Transform stoneInstance = Instantiate(waterPrefab).transform;
+                    stoneInstance.position = position;
+                }
+                
+                if (currentChar == 'g')
+                {
+                    Vector3 position = new Vector3(columnIndex + 0.5f, row + 0.5f, -2f);
+                    Transform stoneInstance = Instantiate(goalPrefab).transform;
+                    stoneInstance.position = position;
+                }
+                
             }
 
             row++;

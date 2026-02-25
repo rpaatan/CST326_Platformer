@@ -3,17 +3,17 @@ using UnityEngine;
 
 public class CoinCounter : MonoBehaviour
 {
-    public static int Coins; 
+    public static int _coins; 
     public TextMeshProUGUI coinCounterText; 
     
     void Start()
     {
-        Coins = 0; 
+        _coins = 0; 
     }
 
     // Update is called once per frame
     void Update()
     {
-        coinCounterText.text = "X" + Coins.ToString("00"); 
+        coinCounterText.text = "X" + _coins.ToString("00"); 
     }
 }
